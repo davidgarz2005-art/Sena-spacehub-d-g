@@ -1,0 +1,22 @@
+/* Estilos modulares para MainLayout */
+.layout-wrapper {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #f8fafc;
+}
+
+.main-content-container {
+  flex-grow: 1;
+  width: 100%;
+}
+
+.footer-layout {
+  text-align: center;
+  font-size: 0.75rem;
+  color: #94a3b8;
+  font-family: monospace;
+  padding: 1.5rem 1rem;
+  background-color: #ffffff;
+  border-top: 1px solid #e2e8f0;
+}
