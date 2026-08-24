@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 /* Estilos modulares para DashboardPage */
 .dashboard-container {
   max-width: 1200px;
@@ -24,3 +25,83 @@
 .btn-filter { padding: 0.25rem 0.75rem; border-radius: 0.5rem; font-size: 0.75rem; font-weight: 700; border: none; background: transparent; color: #64748b; cursor: pointer; transition: all 0.2s; }
 .btn-filter.active { background-color: #ffffff; color: #212121; box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05); }
 .grid-tarjetas { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem; }
+=======
+.dashboard-page {
+  padding: 1.5rem;
+  max-width: 75rem;
+  margin: 0 auto;
+}
+
+.dashboard-page__encabezado {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.dashboard-page__encabezado h2 { margin: 0; font-size: 1.25rem; font-weight: 800; }
+.dashboard-page__encabezado p { margin: 0.2rem 0 0 0; color: var(--text-secondary); font-size: 0.8rem; }
+
+.estado-sistema {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  background-color: var(--green-soft);
+  color: var(--green);
+  border: 1px solid var(--green);
+  padding: 0.35rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.estado-sistema__punto {
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 50%;
+  background-color: var(--green);
+}
+
+.dashboard-page__stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(11.5rem, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.dashboard-page__paneles {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 1.25rem;
+}
+
+@media (max-width: 60rem) {
+  .dashboard-page__paneles { grid-template-columns: 1fr; }
+}
+
+.panel {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 1.1rem;
+}
+
+.panel__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.panel__header h3 { margin: 0; font-size: 0.85rem; font-weight: 800; }
+
+.panel__tag {
+  font-size: 0.6rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+>>>>>>> master

@@ -3,7 +3,11 @@
   min-height: 100vh;
   display: flex;
   flex-direction: column;
+<<<<<<< HEAD
   background-color: #f8fafc;
+=======
+  background-color: var(--bg-app);
+>>>>>>> master
 }
 
 .layout-content {
@@ -14,9 +18,18 @@
 .sena-footer {
   text-align: center;
   font-size: 0.75rem;
+<<<<<<< HEAD
   color: #94a3b8;
   font-family: monospace;
   padding: 1.5rem 1rem;
   background-color: #ffffff;
   border-top: 1px solid #e2e8f0;
 }
+=======
+  color: var(--text-muted);
+  font-family: monospace;
+  padding: 1.5rem 1rem;
+  background-color: var(--bg-app);
+  border-top: 1px solid var(--border-subtle);
+}
+>>>>>>> master

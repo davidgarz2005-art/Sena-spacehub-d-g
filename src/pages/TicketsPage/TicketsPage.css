@@ -1,0 +1,55 @@
+.tickets-page {
+  padding: 1.5rem;
+  max-width: 75rem;
+  margin: 0 auto;
+}
+
+.tickets-page__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.tickets-page__header h2 { margin: 0; font-size: 1.15rem; font-weight: 800; }
+.tickets-page__header p { margin: 0.2rem 0 0 0; color: var(--text-secondary); font-size: 0.8rem; }
+
+.btn-reportar {
+  background-color: var(--orange);
+  color: #2a1305;
+  border: none;
+  border-radius: var(--radius-sm);
+  padding: 0.55rem 0.9rem;
+  font-size: 0.75rem;
+  font-weight: 800;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.btn-reportar:hover { filter: brightness(1.08); }
+
+.tickets-page__lista {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.ticket-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-left: 3px solid var(--orange);
+  border-radius: var(--radius-md);
+  padding: 0.9rem 1rem;
+}
+
+.ticket-card__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.4rem;
+}
+
+.ticket-card__id { font-size: 0.65rem; color: var(--text-muted); font-weight: 700; }
+.ticket-card__titulo { margin: 0 0 0.3rem 0; font-size: 0.9rem; font-weight: 800; }
+.ticket-card__desc { margin: 0; font-size: 0.75rem; color: var(--text-secondary); }

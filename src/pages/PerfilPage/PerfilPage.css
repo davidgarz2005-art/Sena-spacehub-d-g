@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 .perfil-container {
   max-width: 1200px;
   margin: 0 auto;
@@ -88,3 +89,13 @@
 }
 
 .perfil-btn-toggle:hover { background-color: #39A900; }
+=======
+.perfil-page {
+  padding: 8px;
+}
+
+.perfil-page__nota {
+  color: #888;
+  font-style: italic;
+}
+>>>>>>> master

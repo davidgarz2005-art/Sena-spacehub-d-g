@@ -1,0 +1,56 @@
+.donut-chart {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.donut-chart__circulo {
+  width: 8rem;
+  height: 8rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.donut-chart__centro {
+  width: 5.2rem;
+  height: 5.2rem;
+  background-color: var(--bg-card);
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.donut-chart__numero { font-size: 1.4rem; font-weight: 800; color: var(--text-primary); }
+.donut-chart__label { font-size: 0.6rem; color: var(--text-muted); text-transform: uppercase; }
+
+.donut-chart__leyenda {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+}
+
+.donut-chart__leyenda li { display: flex; align-items: center; gap: 0.5rem; }
+
+.donut-chart__punto {
+  width: 0.6rem;
+  height: 0.6rem;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.donut-chart__punto--green { background-color: var(--green); }
+.donut-chart__punto--yellow { background-color: var(--yellow); }
+.donut-chart__punto--cyan { background-color: var(--cyan); }
+.donut-chart__punto--red { background-color: var(--red); }

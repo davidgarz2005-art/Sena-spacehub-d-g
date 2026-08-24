@@ -1,0 +1,41 @@
+.stat-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 1rem 1.1rem;
+  border-left: 3px solid var(--green);
+}
+
+.stat-card__titulo {
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+  margin: 0 0 0.4rem 0;
+  font-weight: 700;
+}
+
+.stat-card__valor {
+  font-size: 1.65rem;
+  font-weight: 800;
+  margin: 0;
+  color: var(--text-primary);
+}
+
+.stat-card__nota {
+  font-size: 0.65rem;
+  color: var(--text-secondary);
+  margin: 0.35rem 0 0 0;
+}
+
+.stat-card--green { border-left-color: var(--green); }
+.stat-card--green .stat-card__valor { color: var(--green); }
+
+.stat-card--cyan { border-left-color: var(--cyan); }
+.stat-card--cyan .stat-card__valor { color: var(--cyan); }
+
+.stat-card--yellow { border-left-color: var(--yellow); }
+.stat-card--yellow .stat-card__valor { color: var(--yellow); }
+
+.stat-card--red { border-left-color: var(--red); }
+.stat-card--red .stat-card__valor { color: var(--red); }
