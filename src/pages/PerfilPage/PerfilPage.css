@@ -1,0 +1,8 @@
+.perfil-page {
+  padding: 8px;
+}
+
+.perfil-page__nota {
+  color: #888;
+  font-style: italic;
+}

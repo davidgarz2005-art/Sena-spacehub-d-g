@@ -1,0 +1,38 @@
+.barchart-lab {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.barchart-lab__fila { display: flex; flex-direction: column; gap: 0.35rem; }
+
+.barchart-lab__etiqueta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.72rem;
+  color: var(--text-secondary);
+}
+
+.barchart-lab__porcentaje { font-weight: 800; }
+.barchart-lab__porcentaje--green { color: var(--green); }
+.barchart-lab__porcentaje--cyan { color: var(--cyan); }
+.barchart-lab__porcentaje--yellow { color: var(--yellow); }
+
+.barchart-lab__track {
+  width: 100%;
+  height: 0.5rem;
+  background-color: var(--bg-card-alt);
+  border: 1px solid var(--border-subtle);
+  border-radius: 9999px;
+  overflow: hidden;
+}
+
+.barchart-lab__fill {
+  height: 100%;
+  border-radius: 9999px;
+  transition: width 0.4s ease;
+}
+
+.barchart-lab__fill--green { background-color: var(--green); }
+.barchart-lab__fill--cyan { background-color: var(--cyan); }
+.barchart-lab__fill--yellow { background-color: var(--yellow); }

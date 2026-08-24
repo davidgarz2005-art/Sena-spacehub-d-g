@@ -1,0 +1,113 @@
+.registro-modal {
+  width: 100%;
+  max-width: 24rem;
+  background-color: var(--bg-panel);
+  border: 1px solid var(--cyan);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 0 0 1px rgba(56, 189, 248, 0.15), 0 20px 40px -12px rgba(0, 0, 0, 0.6);
+  padding: 1.25rem;
+}
+
+.registro-modal__header {
+  margin-bottom: 0.9rem;
+}
+
+.registro-modal__badge {
+  display: inline-block;
+  background-color: var(--cyan-soft);
+  color: var(--cyan);
+  font-weight: 700;
+  font-size: 0.75rem;
+  padding: 0.3rem 0.6rem;
+  border-radius: var(--radius-sm);
+}
+
+.registro-modal__form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.registro-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.registro-field span {
+  font-size: 0.65rem;
+  color: var(--text-secondary);
+  font-weight: 700;
+}
+
+.registro-field input {
+  background-color: var(--bg-input);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  color: var(--text-primary);
+  padding: 0.5rem 0.6rem;
+  font-size: 0.8rem;
+  outline: none;
+}
+
+.registro-field input:focus {
+  border-color: var(--cyan);
+}
+
+.registro-rol-group {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.registro-rol-btn {
+  flex: 1;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-strong);
+  color: var(--text-secondary);
+  border-radius: var(--radius-sm);
+  padding: 0.45rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.registro-rol-btn.activo {
+  background-color: var(--green-soft);
+  border-color: var(--green);
+  color: var(--green);
+}
+
+.registro-modal__error {
+  color: var(--red);
+  font-size: 0.7rem;
+  margin: 0;
+}
+
+.registro-modal__acciones {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.25rem;
+}
+
+.btn-crear {
+  flex: 1;
+  background-color: var(--green);
+  border: none;
+  color: #06210f;
+  border-radius: var(--radius-sm);
+  padding: 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.btn-crear:hover {
+  background-color: var(--green-strong);
+}
+
+.registro-modal__footer {
+  text-align: center;
+  font-size: 0.7rem;
+  color: var(--text-secondary);
+  margin: 0.9rem 0 0 0;
+}

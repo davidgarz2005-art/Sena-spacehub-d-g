@@ -1,0 +1,118 @@
+:root {
+  /* Fondos */
+  --bg-app: #0a0e1a;
+  --bg-panel: #0f1628;
+  --bg-card: #121a2e;
+  --bg-card-alt: #0d1424;
+  --bg-input: #0a1120;
+
+  /* Bordes */
+  --border-subtle: #1e293b;
+  --border-strong: #2a3a52;
+
+  /* Texto */
+  --text-primary: #e6edf5;
+  --text-secondary: #8b98ab;
+  --text-muted: #5b6b83;
+
+  /* Acento principal: verde SENA */
+  --green: #22c55e;
+  --green-strong: #16a34a;
+  --green-soft: rgba(34, 197, 94, 0.12);
+
+  /* Acentos secundarios */
+  --cyan: #38bdf8;
+  --cyan-soft: rgba(56, 189, 248, 0.12);
+  --yellow: #eab308;
+  --yellow-soft: rgba(234, 179, 8, 0.12);
+  --orange: #f97316;
+  --orange-soft: rgba(249, 115, 22, 0.12);
+  --red: #ef4444;
+  --red-soft: rgba(239, 68, 68, 0.12);
+
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  background-color: var(--bg-app);
+  color: var(--text-primary);
+}
+
+button {
+  font-family: inherit;
+}
+
+/* ---- Estilos compartidos: tablas, badges, botones de fila ---- */
+
+.tabla {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.8rem;
+}
+
+.tabla thead th {
+  text-align: left;
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+  padding: 0.6rem 0.75rem;
+  border-bottom: 1px solid var(--border-strong);
+}
+
+.tabla tbody td {
+  padding: 0.65rem 0.75rem;
+  border-bottom: 1px solid var(--border-subtle);
+  color: var(--text-primary);
+}
+
+.tabla tbody tr:hover { background-color: rgba(255, 255, 255, 0.02); }
+
+.celda-codigo { font-weight: 700; color: var(--green); }
+
+.badge {
+  display: inline-block;
+  padding: 0.2rem 0.6rem;
+  border-radius: 9999px;
+  font-size: 0.65rem;
+  font-weight: 700;
+}
+
+.badge--verde { background-color: var(--green-soft); color: var(--green); }
+.badge--amarillo { background-color: var(--yellow-soft); color: var(--yellow); }
+.badge--rojo { background-color: var(--red-soft); color: var(--red); }
+.badge--cyan { background-color: var(--cyan-soft); color: var(--cyan); }
+
+.btn-fila {
+  background: none;
+  border: 1px solid var(--border-strong);
+  color: var(--text-secondary);
+  border-radius: var(--radius-sm);
+  padding: 0.3rem 0.55rem;
+  font-size: 0.65rem;
+  font-weight: 700;
+  cursor: pointer;
+  margin-right: 0.35rem;
+}
+.btn-fila:hover { border-color: var(--green); color: var(--green); }
+
+.btn-agregar {
+  background-color: var(--green);
+  color: #06210f;
+  border: none;
+  border-radius: var(--radius-sm);
+  padding: 0.55rem 0.9rem;
+  font-size: 0.75rem;
+  font-weight: 800;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.btn-agregar:hover { background-color: var(--green-strong); }
